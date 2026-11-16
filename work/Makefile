@@ -11,9 +11,9 @@
 
 PREFIX=
 LIB=REY_GR04_SKY130A
-CELL=REY_GR04
+CELL=tt_um_rey_gr04_analogicus
 
 #- Provide cells you want to check for the lvsall drcall commands
-CELLS = REY_GR04
+CELLS = REY_GR04 tt_um_rey_gr04_analogicus
 
 include ../tech/make/core.make
